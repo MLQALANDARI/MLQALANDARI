@@ -1,16 +1,95 @@
-## Hi there 👋
 
-<!--
-**MLQALANDARI/MLQALANDARI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Mohammad Jafar Qalandari
 
-Here are some ideas to get you started:
+### 💻 Computer Science Student | 🐍 Python Developer | 🤖 Aspiring Machine Learning Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Science student passionate about programming, problem-solving, Artificial Intelligence, and building practical software projects.
+
+Currently, I'm focusing on Python, Data Structures & Algorithms, Data Science, and Machine Learning.
+
+---
+
+## 🚀 About Me
+
+- 🎓 Computer Science Student
+- 🐍 Developing my Python programming skills
+- 🤖 Exploring Machine Learning and Artificial Intelligence
+- 📊 Interested in Data Analysis and Recommendation Systems
+- 🧠 Practicing Data Structures and Algorithms
+- 🚀 Building projects and learning through implementation
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Libraries & Frameworks
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## 📌 Featured Projects
+
+### 🤖 Intelligent Product Recommendation System
+
+A Machine Learning project based on the Online Retail dataset.
+
+**Current implementation:**
+- Data inspection and preprocessing
+- Missing-value analysis
+- Duplicate detection and removal
+- Transaction cleaning
+- Customer spending analysis
+
+**Upcoming implementation:**
+- Customer-Product Matrix
+- Customer Similarity
+- Recommendation Algorithm
+- Model Evaluation
+
+🔗 [View Project Repository](https://github.com/MLQALANDARI/Intelligent-Product-Recommendation-system)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MLQALANDARI&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MLQALANDARI&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🎯 Current Learning Goals
+
+- Strengthening Python programming
+- Mastering Data Structures & Algorithms
+- Learning Machine Learning algorithms
+- Building real-world ML projects
+- Developing a strong technical portfolio
+
+---
+
+## 🌱 My Philosophy
+
+> Learn by building. Improve by practicing. Grow by never stopping.
+
+---
+
+### 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-MLQALANDARI-181717?style=for-the-badge&logo=github)](https://github.com/MLQALANDARI)
+
+Thanks for visiting my profile! ⭐
