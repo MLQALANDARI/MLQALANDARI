@@ -47,18 +47,33 @@ Currently, I'm focusing on Python, Data Structures & Algorithms, Data Science, a
 
 A Machine Learning project based on the Online Retail dataset.
 
-**Current implementation:**
-- Data inspection and preprocessing
-- Missing-value analysis
-- Duplicate detection and removal
-- Transaction cleaning
-- Customer spending analysis
+Completed implementation:
 
-**Upcoming implementation:**
-- Customer-Product Matrix
-- Customer Similarity
-- Recommendation Algorithm
-- Model Evaluation
+Data inspection and preprocessing
+
+Missing-value analysis
+
+Duplicate detection and removal
+
+Transaction cleaning
+
+Customer spending analysis
+
+Customer-Product Matrix
+
+Customer Similarity using Cosine Similarity
+
+Similar Customer Identification
+
+Product Recommendation Algorithm
+
+Future improvements:
+
+Recommendation quality evaluation
+
+Model performance analysis
+
+Further optimization of recommendation results
 
 🔗 [View Project Repository](https://github.com/MLQALANDARI/Intelligent-Product-Recommendation-system)
 
