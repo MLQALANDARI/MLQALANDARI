@@ -41,39 +41,35 @@ Currently, I'm focusing on Python, Data Structures & Algorithms, Data Science, a
 
 ---
 
-## 📌 Featured Projects
+Featured Projects
 
-### 🤖 Intelligent Product Recommendation System
+🤖 Intelligent Product Recommendation System
 
-A Machine Learning project based on the Online Retail dataset.
+A Python-based Machine Learning project that implements a Customer-Based Collaborative Filtering recommendation approach using the Online Retail dataset.
 
-Completed implementation:
+Completed Implementation:
 
-Data inspection and preprocessing
+Dataset loading and inspection
 
-Missing-value analysis
+Missing-value analysis and handling
 
 Duplicate detection and removal
 
-Transaction cleaning
+Transaction data cleaning and preprocessing
 
 Customer spending analysis
 
-Customer-Product Matrix
+Customer-Product Matrix construction
 
-Customer Similarity using Cosine Similarity
+Customer similarity calculation using Cosine Similarity
 
-Similar Customer Identification
+Similar customer identification
 
-Product Recommendation Algorithm
+Personalized product recommendation algorithm
 
-Future improvements:
+Technologies Used:
 
-Recommendation quality evaluation
-
-Model performance analysis
-
-Further optimization of recommendation results
+Python · Pandas · NumPy · Scikit-learn · OpenPyXL
 
 🔗 [View Project Repository](https://github.com/MLQALANDARI/Intelligent-Product-Recommendation-system)
 
