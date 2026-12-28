@@ -102,5 +102,8 @@ Python · Pandas · NumPy · Scikit-learn · OpenPyXL
 ### 📫 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-MLQALANDARI-181717?style=for-the-badge&logo=github)](https://github.com/MLQALANDARI)
+### Competitive Programming
+
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/mj_qalandari)
 
 Thanks for visiting my profile! ⭐
